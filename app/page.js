@@ -24,7 +24,7 @@ export default function Home() {
         {/* Title */}
         <h1 className="text-3xl font-bold mb-6 text-center">
           <span className="text-white">Docu</span>
-          <span className={`${pacifico.className} text-yellow-400`}>
+          <span className={`${pacifico.className} text-white-50`}>
             Sign
           </span>
         </h1>
